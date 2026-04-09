@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "JPDB Search",
+  "version": "1.1",
+  "icons": {
+    "128": "icon.png"
+  },
+  "permissions": ["contextMenus"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
